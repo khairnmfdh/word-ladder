@@ -1,0 +1,27 @@
+<!-- index.html -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<input id="name" placeholder="Name">
+<input id="code" placeholder="Room code">
+<button id="create">Create</button>
+<button id="join">Join</button>
+<button id="start">Start</button>
+<div id="tiles"></div>
+
+<style>
+  #tiles { display: flex; gap: 8px; margin: 16px 0; }
+  .tile {
+    width: 56px; height: 56px; display: grid; place-items: center;
+    font: bold 32px sans-serif; border: 2px solid #888; border-radius: 8px;
+  }
+  .flip { animation: flip .5s; }
+  .shake { animation: shake .4s; }
+  @keyframes flip { 50% { transform: rotateX(90deg); background: gold; } }
+  @keyframes shake {
+    25% { transform: translateX(-8px); }
+    75% { transform: translateX(8px); }
+  }
+</style>
+<pre id="status"></pre>
+<input id="word" maxlength="4" placeholder="Next word">
+<button id="play">Play</button>
+<script type="module" src="app.js"></script>
