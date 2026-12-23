@@ -13,7 +13,11 @@ import { oneLetterApart, nextTurn } from "./logic.js";
 
 const db = getDatabase(
   initializeApp({
-    /* paste your config, including databaseURL */
+    apiKey: "...",
+    authDomain: "word-ladder-325cf.firebaseapp.com",
+    databaseURL: "https://word-ladder-325cf-default-rtdb.asia-southeast1.firebasedatabase.app/",
+    projectId: "word-ladder-325cf",
+    appId: "...",
   }),
 );
 const $ = (id) => document.getElementById(id);
